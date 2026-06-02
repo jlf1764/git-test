@@ -1,16 +1,12 @@
 package com.atguigu;
 
+import com.atguigu.util.MessagePrinter;
+
 public class GitTest {
 
     public static void main(String[] args) {
-        System.out.println("hello git");
-        System.out.println("hello git2");
-        System.out.println("hello git3");
-        System.out.println("hello git4");
-        System.out.println("master test!");
-        System.out.println("hot-fix test!");
-        System.out.println("push test!");
-        System.out.println("pull test!");
+        MessagePrinter.printWithPrefix("hello", "git", "git2", "git3", "git4");
+        MessagePrinter.printWithSuffix("test!", "master", "hot-fix", "push", "pull");
     }
 
 }
